@@ -1,0 +1,8 @@
+{
+  "name": "StrataML Data Analytics Advisor",
+  "description": "AI-powered data analytics advisor that profiles CSV and Excel datasets, audits data quality, and uses Gemini to recommend tailored machine learning algorithms, statistical methods, and business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
